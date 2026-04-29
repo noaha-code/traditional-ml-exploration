@@ -7,7 +7,7 @@ I have gathered four datasets for my project, two where the target variable is c
 
 # HYPOTHESES 
 
-For my regression sub-experiment, I will be training the two datasets on the machine learning algorithms linear regression, decision tree, and random forest. If the features of the data have linear relationships with the target variable, then linear regression should perform better than both a decision tree and a random forest. If the features are not linear with respect to the target variable however, both a decision tree and a random forest should perform better than linear regression. In this case the decision tree should perform the best due to bagging reducing the high-variance that is associated with decision trees.
+For my regression sub-experiment, I will be training the two datasets on the machine learning algorithms linear regression, decision tree, and random forest. If the features of the data have linear relationships with the target variable, then linear regression should perform better than both a decision tree and a random forest. If the features are not linear with respect to the target variable however, both a decision tree and a random forest should perform better than linear regression. In this case the random forest should perform the best due to bagging reducing the high-variance that is associated with decision trees.
 
 (Note: Technically linear regression refers generally to a model that can be described as a function $\Phi(x)^T\theta$ meaning that the function only has to be linear in the model parameters $\theta$ and can result in nonlinear functions. However, for this experiment we are using linear regression to fit a straight line to data, meaning our model can be described by the function $x^T\theta$.)
 
